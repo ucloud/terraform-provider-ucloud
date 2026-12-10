@@ -91,6 +91,17 @@
         "website/docs/r/udb_mysql_*"
       ]
     },
+    "udb_postgresql": {
+      "github_users": [
+        "jemy-wang"
+      ],
+      "paths": [
+        "products/udb_postgresql/**",
+        "examples/udb_postgresql/**",
+        "website/docs/d/udb_postgresql_*",
+        "website/docs/r/udb_postgresql_*"
+      ]
+    },
     "udisk": {
       "github_users": [
         "Ali1213",
