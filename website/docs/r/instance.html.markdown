@@ -167,7 +167,7 @@ The following arguments are supported:
 * `hotplug_feature` - (Optional, ForceNew) Enable the hot upgrade feature of the instance. (Default: `false`).
 * `uni_feature` - (Optional, ForceNew) Enable the elastic network interface feature of the instance. (Default: `false`).
 * `gpu` - (Optional, ForceNew) The count of GPU cores, range: 1-8, only supported by GPU machine types.
-* `gpu_type` - (Optional, ForceNew) The type of GPU, required when the machine type is `G`. Possible values are: `K80`, `P40`, `V100`, `V100S`, `T4`, `T4A`, `T4S`, `2080`, `2080Ti`, `2080Ti-4C`, `2080TiS`, `2080TiPro`, `1080Ti`, `3080Ti`, `3090`, `4090`, `4090Pro`, `4090_48G`, `4090LD`, `5090`, `5090Pro`, `BR104P`, `MR-V100`, `A100`, `A800`, `H20`, `H800`.
+* `gpu_type` - (Optional, ForceNew) The type of GPU, required when the machine type is `G`. Possible values are: `K80`, `P40`, `V100`, `V100S`, `T4`, `T4A`, `T4S`, `2080`, `2080Ti`, `2080Ti-4C`, `2080TiS`, `2080TiPro`, `1080Ti`, `3080Ti`, `3090`, `4090`, `4090Pro`, `4090_48G`, `4090LD`, `5090`, `5090Pro`, `BR104P`, `MR-V100`.
 * `alarm_template_id` - (Optional, ForceNew) The ID of the alarm template to bind to the instance. Binding failure does not affect instance creation. The value is an integer alarm template ID (range: 1-2147483647).
 * `auto_data_disk_init` - (Optional, ForceNew) Whether to automatically partition and mount the data disks when the image supports Cloud-init. Possible values are: `On` for auto mount (default), `Off` for no auto mount.
 * `coupon_id` - (Optional, ForceNew) The ID of the host coupon to use for payment.

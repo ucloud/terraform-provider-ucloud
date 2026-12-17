@@ -448,7 +448,6 @@ func resourceUCloudInstance() *schema.Resource {
 					"2080Ti", "2080Ti-4C", "2080TiS", "2080TiPro", "1080Ti",
 					"3080Ti", "3090", "4090", "4090Pro", "4090_48G", "4090LD",
 					"5090", "5090Pro", "BR104P", "MR-V100",
-					"A100", "A800", "H20", "H800",
 				}, false),
 			},
 
