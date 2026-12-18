@@ -727,7 +727,7 @@ type UHostInstanceSet struct {
 	// GPU个数
 	GPU int
 
-	// GPU类型;枚举值["K80", "P40", "V100", "T4","T4A", "T4S","2080Ti","2080Ti-4C","1080Ti", "T4/4", "MI100", "V100S",2080","2080TiS","2080TiPro","3090","4090","4090Pro","A100","A800","H20"]
+	// GPU类型;枚举值["K80", "P40", "V100", "T4","T4A", "T4S","2080Ti","2080Ti-4C","1080Ti", "T4/4", "MI100", "V100S",2080","2080TiS","2080TiPro","3090","4090","4090Pro"]
 	GpuType string
 
 	// true: 开启 hidden kvm 功能；false: 不是
