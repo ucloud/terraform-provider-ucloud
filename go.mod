@@ -1,6 +1,6 @@
 module github.com/terraform-providers/terraform-provider-ucloud
 
-go 1.19
+go 1.25.0
 
 require (
 	github.com/hashicorp/hcl v0.0.0-20170504190234-a4b07c25de5f
@@ -71,7 +71,7 @@ require (
 	golang.org/x/net v0.0.0-20191009170851-d66e71096ffb // indirect
 	golang.org/x/oauth2 v0.0.0-20190604053449-0f29369cfe45 // indirect
 	golang.org/x/sys v0.0.0-20220422013727-9388b58f7150 // indirect
-	golang.org/x/text v0.3.2 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	google.golang.org/api v0.9.0 // indirect
 	google.golang.org/appengine v1.6.1 // indirect
 	google.golang.org/genproto v0.0.0-20190819201941-24fa4b261c55 // indirect
